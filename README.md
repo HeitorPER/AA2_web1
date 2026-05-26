@@ -40,7 +40,7 @@ O **PESCD** é um sistema web para gerenciamento de estágios e créditos discen
 
 ```
 [✓] Modelagem das entidades de persistência
-[ ] Repositories e DAOs
+[✓] Repositories e DAOs
 [ ] Controllers
 [ ] Views (Thymeleaf)
 [ ] Autenticação e controle de acesso (Spring Security)
